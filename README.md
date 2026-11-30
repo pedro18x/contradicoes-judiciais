@@ -1,5 +1,7 @@
 # Detecção de contradições internas em decisões judiciais
 
+**Português** | [English](README.en.md)
+
 Código, artefatos e resultados do trabalho de conclusão de curso *Detecção Automática de Contradições Internas em Decisões Judiciais por Mineração de Argumentos e Inferência de Linguagem Natural* (Ciência da Computação, UNIPÊ, 2026).
 
 O trabalho avalia se a combinação de Mineração de Argumentos (MA) e Inferência de Linguagem Natural (NLI) detecta contradições internas em acórdãos do Superior Tribunal de Justiça (STJ) melhor que um *baseline* de similaridade e regras. A hipótese era que a abordagem atingiria F1 de pelo menos 0,75 e superaria o *baseline*.
