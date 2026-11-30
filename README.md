@@ -106,7 +106,7 @@ Média entre as 5 partições; os desvios estão em [`ablacao_sintetica.md`](doc
 | | P (par) | R (par) | F1 (par) | P (decisão) | R (decisão) | F1 (decisão) |
 |---|---|---|---|---|---|---|
 | A: *baseline* | 0,001 | 0,005 | 0,001 | 0,569 | 0,495 | 0,495 |
-| B: todos os pares + LLM | 0,234 | 0,100 | 0,134 | 0,742 | 0,210 | 0,319 |
+| B: pares por similaridade + LLM | 0,234 | 0,100 | 0,134 | 0,742 | 0,210 | 0,319 |
 | C: MA + LLM | 0,274 | 0,840 | **0,412** | 0,905 | 0,900 | **0,902** |
 | D: MA + NLI local | 0,098 | 0,775 | 0,173 | 0,532 | 0,985 | 0,690 |
 
@@ -121,7 +121,7 @@ Nível da decisão, média entre as 5 partições ([`ablacao_tribunal.md`](docs/
 | | P | R | F1 | Acurácia | Decisões sinalizadas (total) |
 |---|---|---|---|---|---|
 | A: *baseline* | 0,487 | 0,950 | 0,643 | 0,475 | 195 de 200 |
-| B: todos os pares + LLM | 0,905 | 0,160 | 0,262 | 0,570 | 18 de 200 |
+| B: pares por similaridade + LLM | 0,905 | 0,160 | 0,262 | 0,570 | 18 de 200 |
 | C: MA + LLM | 0,619 | 0,250 | 0,353 | 0,545 | 41 de 200 |
 | D: MA + NLI local | 0,497 | 0,960 | 0,655 | 0,495 | 193 de 200 |
 
